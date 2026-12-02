@@ -28,7 +28,7 @@ Turn OpenAPI documents from one or more services into an API documentation Skill
 
 ## Quick start
 
-Requires **Node.js 20 or newer**.
+Requires **Node.js 18 or newer** (remote service URLs rely on the built-in `fetch`).
 
 ### 1. Install
 

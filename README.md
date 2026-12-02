@@ -28,8 +28,8 @@
 
 | 你的需求 | 使用方式 | 环境要求 |
 | --- | --- | --- |
-| 在前端或其他项目中，从 OpenAPI 地址或本地文件生成 Skill | **Node CLI** | Node.js 20+ |
-| 汇总多个服务的文档，或分发给多个 Agent | **Node CLI** | Node.js 20+ |
+| 在前端或其他项目中，从 OpenAPI 地址或本地文件生成 Skill | **Node CLI** | Node.js 18+ |
+| 汇总多个服务的文档，或分发给多个 Agent | **Node CLI** | Node.js 18+ |
 | 从运行中的 Spring Boot 服务下载 Skill ZIP | **Spring Boot Starter** | JDK 17+、Spring Boot WebMVC、SpringDoc |
 | 在自己的 Java 工具中集成文档转换 | **Java Core** | JDK 17+ |
 
@@ -214,7 +214,7 @@ Node 在文档读取、校验或生成失败时保留已有 Skill；多个输出
 
 ## 本地开发与验证
 
-在仓库根目录执行。Java 需要 JDK 17 和 Maven；Node 需要 Node.js 20+。
+在仓库根目录执行。Java 需要 JDK 17 和 Maven；Node 需要 Node.js 18+。
 
 **Node 构建与测试：**
 

@@ -28,8 +28,8 @@ Turn OpenAPI documents into API documentation Skills for AI coding agents. Help 
 
 | Your goal | Integration | Requirements |
 | --- | --- | --- |
-| Generate a Skill from OpenAPI URLs or local files in a frontend or other project | **Node CLI** | Node.js 20+ |
-| Combine services or distribute documentation to multiple agents | **Node CLI** | Node.js 20+ |
+| Generate a Skill from OpenAPI URLs or local files in a frontend or other project | **Node CLI** | Node.js 18+ |
+| Combine services or distribute documentation to multiple agents | **Node CLI** | Node.js 18+ |
 | Download a Skill ZIP from a running Spring Boot service | **Spring Boot Starter** | JDK 17+, Spring Boot WebMVC, SpringDoc |
 | Integrate conversion into your own Java tools | **Java Core** | JDK 17+ |
 
@@ -215,7 +215,7 @@ Node preserves existing Skills when reading, validation, or generation fails. Mu
 
 ## Local development and verification
 
-Run from the repository root. Java requires JDK 17 and Maven; Node requires Node.js 20+.
+Run from the repository root. Java requires JDK 17 and Maven; Node requires Node.js 18+.
 
 **Node build and tests:**
 

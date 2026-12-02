@@ -24,6 +24,14 @@ test("publishes under the unscoped openapi-skill name", () => {
   assert.ok(packageJson.files.includes("README.en.md"));
 });
 
+test("documents the same minimum Node version as package metadata", () => {
+  const minimum = packageJson.engines.node.replace(/^>=\s*/, "");
+  assert.match(minimum, /^\d+(\.\d+){0,2}$/);
+  assert.equal(packageLock.packages[""].engines.node, packageJson.engines.node);
+  assert.ok(readmeZh.includes(`Node.js ${minimum} 或更高版本`));
+  assert.ok(readmeEn.includes(`Node.js ${minimum} or newer`));
+});
+
 test("ships a Chinese default README with reciprocal English navigation", () => {
   assert.match(readmeZh, /^# openapi-skill/m);
   assert.match(readmeZh, /\*\*简体中文\*\* \| \[English\]\(README\.en\.md\)/);

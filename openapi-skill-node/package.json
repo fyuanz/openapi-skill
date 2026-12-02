@@ -28,7 +28,7 @@
     "benchmark": "npm run build && node scripts/benchmark-retrieval.mjs"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=18"
   },
   "keywords": [
     "openapi",

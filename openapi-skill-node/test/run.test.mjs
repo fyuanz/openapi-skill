@@ -86,6 +86,7 @@ test('does not replace an existing generated skill when a download fails', async
   await run({ cwd: root });
   const before = await readFile(join(output, 'demo-api', 'SKILL.md'), 'utf8');
   server.close();
+  server.closeAllConnections();
   await assert.rejects(run({ cwd: root }));
   assert.equal(await readFile(join(output, 'demo-api', 'SKILL.md'), 'utf8'), before);
 });

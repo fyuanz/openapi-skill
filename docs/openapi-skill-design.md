@@ -18,7 +18,7 @@ Vue 3 或其他 Node.js 项目可使用 `openapi-skill` CLI/库，显式配置�
 在本项目生成一个 Skill。Skill 默认命名为 `api-docs`，服务内容全部物理包含在其中，不要求另外安装服务级
 Skill，也不使用文件系统符号链接。
 
-运行时链路支持 Java 17、Spring Boot WebMVC 3.5.x、SpringDoc 2.8.x；Node 包要求 Node.js 20+。两条链路
+运行时链路支持 Java 17、Spring Boot WebMVC 3.5.x、SpringDoc 2.8.x；Node 包要求 Node.js 18+（远程地址读取依赖内置 `fetch`）。两条链路
 都只接受 `openapi: 3.0.x` / `3.1.x` JSON。转换过程不调用 LLM、业务接口或外部 `$ref`，不解析 Swagger UI HTML。
 
 ## 2. 运行时主流程
